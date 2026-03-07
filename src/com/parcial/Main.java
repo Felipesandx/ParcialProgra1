@@ -7,15 +7,15 @@ public class Main {
 
 	public static void main(String[] args) {
 		
-		tablaDeMultiplicar12();
+	//	tablaDeMultiplicar12();
 	//	promedioDeCalificaciones();
+		generarCorreo();
 
 	}
 	//Problema #1
 	public static void tablaDeMultiplicar12() {
 		System.out.println("Bienvenido! Ingresa un número del (1-12) para concer su tabla de multiplicar hasta el 12");
-		System.out.print("Número:");
-		int numero = sc.nextInt();
+		int numero = leerEntero("Número");
 		if (numero < 1 || numero > 12) {
 			System.out.println("Número fuera de rango");
 			return;
@@ -38,7 +38,7 @@ public class Main {
 		double suma = (calificacion1+calificacion2+calificacion3+calificacion4+calificacion5);
 		double promedio = suma/5;
 		
-		System.out.println("El promedio de las calificaciones es: " +(float) promedio);
+		System.out.println("El promedio de las calificaciones es: " + promedio);
 		
 	}
 	//Validación de decimales
@@ -58,7 +58,37 @@ public class Main {
 		return numero;
 	}
 	// Problema #3
-	
+	public static void generarCorreo() {
+		System.out.println("Bienvenido! Escre tu nombre y apellido para generar un correo");
+		System.out.print("Nombre: ");
+		String nombre = sc.nextLine();
+		System.out.print("Apellido: ");
+		String apellido = sc.nextLine();
+		String correo = (nombre+apellido);
+		correo = correo.toLowerCase();
+		correo = correo.replace(" ", "");
+		
+		System.out.println(correo + "@umg.edu.gt");
+		
+		
+	}
+	//validacion de enteros
+	static int leerEntero (String mensaje) {
+		int numero = 0;
+		boolean valido = false;
+		
+		while(!valido) {
+			try {
+				System.out.print(mensaje + ":");
+				numero = Integer.parseInt(sc.nextLine());
+				valido = true;
+			}catch(NumberFormatException e) {
+				System.out.println("Error, ingresa un numero válido");
+			}
+		}
+		return numero;
+	}
+
 }
 
 //texto.texto.replace (" ", " ");
