@@ -7,15 +7,19 @@ public class Main {
 
 	public static void main(String[] args) {
 		
-	//	tablaDeMultiplicar12();
-		promedioDeCalificaciones();
+		tablaDeMultiplicar12();
+	//	promedioDeCalificaciones();
 
 	}
 	//Problema #1
 	public static void tablaDeMultiplicar12() {
-		System.out.println("Bienvenido! Ingresa un número para concer su tabla de multiplicar hasta el 12");
+		System.out.println("Bienvenido! Ingresa un número del (1-12) para concer su tabla de multiplicar hasta el 12");
 		System.out.print("Número:");
 		int numero = sc.nextInt();
+		if (numero < 1 || numero > 12) {
+			System.out.println("Número fuera de rango");
+			return;
+		}
 	
 			System.out.println("Tabla de multiplicación de " + numero);
 			for (int i = 1; i <= 12; i++) {
@@ -34,7 +38,7 @@ public class Main {
 		double suma = (calificacion1+calificacion2+calificacion3+calificacion4+calificacion5);
 		double promedio = suma/5;
 		
-		System.out.println("El promedio de las calificaciones es: " + promedio);
+		System.out.println("El promedio de las calificaciones es: " +(float) promedio);
 		
 	}
 	//Validación de decimales
@@ -53,6 +57,7 @@ public class Main {
 		}
 		return numero;
 	}
+	// Problema #3
 	
 }
 
