@@ -129,8 +129,11 @@ public class Main {
 		System.out.print("Apellido: ");
 		String apellido = sc.nextLine();
 		
-		nombre = nombre.charAt(0);
+		String usuario = (nombre+apellido);
+		usuario= usuario.toLowerCase();
+		usuario = usuario.replace(" ", "");
 		
+		System.out.println("Su usuario es: " + usuario);
 	}
 
 }
