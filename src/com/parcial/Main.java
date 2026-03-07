@@ -6,6 +6,38 @@ public class Main {
 	static Scanner sc = new Scanner (System.in);
 
 	public static void main(String[] args) {
+		int opcion; 
+	
+		do {
+			System.out.println("Menú - Problemas");
+			System.out.println("1. Tabla de multiplicar");
+			System.out.println("2. Promedio de calificaciones");
+			System.out.println("3. Generar correo");
+			System.out.println("4. Generar usuario");
+			System.out.println("0. Salir");
+			opcion = leerEntero("Ingresa un número");
+			switch (opcion) {
+			case 1:
+				tablaDeMultiplicar12();
+				break;
+			case 2:
+				promedioDeCalificaciones();
+				break;
+			case 3:
+				generarCorreo();
+				break;
+			case 4:
+				generarUsuario();
+				break;
+			case 0:
+				System.out.println("Saliendo del sistema...");
+				sc.close();
+				return;
+				default:
+					System.out.println("Ingresa una opción valida");
+			}
+			
+		}while (opcion != 0);
 		
 	//	tablaDeMultiplicar12();
 	//	promedioDeCalificaciones();
@@ -87,6 +119,18 @@ public class Main {
 			}
 		}
 		return numero;
+	}
+	
+	//problema #4
+	public static void generarUsuario() {
+		System.out.println("Bienvenido! Escre tu nombre y apellido para generar un correo");
+		System.out.print("Nombre: ");
+		String nombre = sc.nextLine();
+		System.out.print("Apellido: ");
+		String apellido = sc.nextLine();
+		
+		nombre = nombre.charAt(0);
+		
 	}
 
 }
