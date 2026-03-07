@@ -121,7 +121,7 @@ public class Main {
 		return numero;
 	}
 	
-	//problema #4
+	//problema #4 //No logré sacar la inicial del nombre
 	public static void generarUsuario() {
 		System.out.println("Bienvenido! Escre tu nombre y apellido para generar un correo");
 		System.out.print("Nombre: ");
@@ -137,6 +137,3 @@ public class Main {
 	}
 
 }
-
-//texto.texto.replace (" ", " ");
-//texto.texto.tolowercase();
